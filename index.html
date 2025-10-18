@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Birthday Page — Login</title>
+  <link rel="stylesheet" href="styel.css">
+</head>
+<body>
+  <!-- LOGIN / PASSWORD (Step 2) -->
+  <div class="login-container" id="loginContainer">
+    <div class="card">
+      <h1>Welcome 🎉</h1>
+      <p class="sub">Please enter name & password to open the birthday page</p>
+
+      <form id="loginForm" autocomplete="off">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter name" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+        <button type="submit" class="btn">Enter</button>
+      </form>
+
+      <p id="errorMessage" class="error" style="display:none;">Name or password is incorrect.</p>
+    </div>
+  </div>
+
+  <!-- MAIN BIRTHDAY PAGE (hidden until correct login) -->
+  <main id="mainContent" class="main-content" style="display:none;">
+    <!-- Section: Birthday Name -->
+    <section class="hero">
+      <h2 id="birthdayName">Happy Birthday — HABIBA!</h2>
+      <p class="hero-sub">Scroll down for wishes, gallery and messages Surprise From Mazi 🎈</p>
+    </section>
+     <!-- Section: Gallery -->
+    <section class="gallery" id="gallery">
+          <div class="wishes-banner">
+  <img src="birthday 1.jpeg" alt="Birthday Banner">
+</div>
+    </section>
+
+
+    <!-- Section: Wishes -->
+    <section class="wishes" id="wishes">
+      <h1>Birthday Wishes 🎉</h1>
+      <p>Happy Birthday Habiba! 🥳 Wishing you a day full of joy and surprises.</p>
+      <p>Many happy returns of the day, Habiba! 🎂 May your year be full of success.</p>
+      <p>Wishing you all the happiness, health, and love in the world, Habiba. 💖</p>
+      <p>Have a fantastic birthday, Habiba! May all your dreams come true. 🎁</p>
+      <p>Cheers to your special day, Habiba! 🍰 Celebrate with lots of fun and laughter.</p>
+      <p>Habiba, may your birthday be as beautiful and amazing as you are! 🌸</p>
+      <p>Sending you love, smiles, and happiness on your special day, Habiba. 💝</p>
+      <p>Happy Birthday Habiba! 🎉 Enjoy every moment and make wonderful memories.</p>
+      <p>Habiba, may your life be filled with endless blessings and happiness. 🌟</p>
+      <p>Wishing you a magical birthday, Habiba! ✨ Have the best day ever.</p>
+    </section>
+     <!-- Section: Gallery -->
+    <section class="gallery" id="gallery">
+      <h1>Birthday Cake Pic  </h1>
+     <img src="birthday 1.jpeg" alt="Birthday Photo 1" class="g-item">
+    <img src="birthday 2.jpeg" alt="Birthday Photo 2" class="g-item">
+    <img src="birthday 3.jpeg" alt="Birthday Photo 3" class="g-item">
+    <img src="birthday 4.jpeg" alt="Birthday Photo 4" class="g-item">
+
+       
+      </div>
+    </section>
+
+    <!-- Section: End / Submitted Wish -->
+
+    <!-- Section: About -->
+    <section class="about" id="about">
+      <h1>MSG BAHLO KAY LIYA</h1>
+      <p>Hi bahlo kasy ho thek he ho gay mota bahlo yad tha ap ki birthday 🎈 ha ap nay tu wish nahi Kiya tha batya bi tha bohl gyi thi ap lakin ap nay batya bi nahi or mujy yad tha or ma birthday 🎂🎈 wish kar skta hon Allah pak ap ko boht sari kuhshya day or kamyab Kary hamsha ap ko happy rahky jaha raho kush raho lambi zindgai dy or os zindgai may skon mayry jasa dost na dyn Jo tumhra skon othl pohltl kar Kay rahk dy😅 khyr wesh karna nahi ata lakin itna pata ha boht wikt Laga bnanay may Koshish tu ki ha bahlo ko asy wesh kro jasy Kise nay bi na Kiya ho
+Kush raho abad raho
+🙂🙂🙂🙂🙂🙂🙂</p>
+    </section>
+
+    <!-- Section: Gallery -->
+    <section class="gallery" id="gallery">
+      <h1>Habiba fvrt pic</h1>
+      <div class="gallery-grid">
+    <img src="pro 1.jpeg" alt="Habiba Photo 1" class="g-item">
+    <img src="pro 2.jpeg" alt="Habiba Photo 2" class="g-item">
+     <img src="pro 3.jpeg" alt="Habiba Photo 3" class="g-item">
+    <img src="pro 4.jpeg" alt="Habiba Photo 4" class="g-item">
+     <img src="pro 5.jpeg" alt="Habiba Photo 5" class="g-item">
+    <img src="pro 6.jpeg" alt="Habiba Photo 6" class="g-item">
+       
+      </div>
+    </section>
+
+    <!-- Section: End / Submitted Wish -->
+    <section class="end" id="end">
+      <h1>MAZI MSG !</h1>
+      <div id="submittedWish">
+        <p>ASHA LAGA HO TU HAPPY HO JANA NA ASHA LAGA HO TU MAF KARNA BAHLO JI </p>
+        <p>BY PAGAL</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
